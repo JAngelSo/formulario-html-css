@@ -1,0 +1,86 @@
+body {
+    background: #eef2f7;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 30px;
+    color: #222;
+}
+
+#contenedor {
+    width: 80%;
+    max-width: 700px;
+    margin: auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #0d47a1;
+    text-align: center;
+    font-size: 28px;
+}
+
+.formulario {
+    background: #f5f5f5;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #888;
+    border-radius: 5px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 100px;
+}
+
+.intereses {
+    margin-top: 20px;
+    padding: 15px;
+    background: #e3f2fd;
+    border: 1px solid #90caf9;
+}
+
+.intereses p {
+    margin: 0;
+    font-weight: bold;
+    color: #0d47a1;
+}
+
+.intereses label {
+    font-weight: normal;
+}
+
+.intereses input {
+    width: auto;
+}
+
+button {
+    width: 100%;
+    height: 45px;
+    margin-top: 20px;
+    background: #1565c0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0d47a1;
+}
